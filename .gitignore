@@ -1,0 +1,11 @@
+# Simulink build & cache artifacts
+slprj/
+*.slxc
+*.autosave
+
+# MATLAB temporary & autosave files
+*.asv
+untitled*.m
+
+# Generated simulation data (reproduced via run_wltp_sim.m)
+*.mat
